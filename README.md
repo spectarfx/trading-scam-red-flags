@@ -16,12 +16,14 @@ stop.
 ## Contents
 
 - [Why careful traders get caught](#why-careful-traders-get-caught)
-- [The 8 patterns](#the-8-patterns)
+- [The 9 patterns](#the-9-patterns)
+- [Quick quiz: real or scam?](#quick-quiz-real-or-scam)
 - [If you have already paid](#if-you-have-already-paid)
 - [Six questions to ask anyone selling trading help](#six-questions-to-ask-anyone-selling-trading-help)
 - [What a legitimate service will never ask for](#what-a-legitimate-service-will-never-ask-for)
 - [Checklist](#checklist)
 - [Printable version](checklist.md)
+- [Article: seven scams aimed at MT5 and prop-firm traders](articles/seven-scams-mt5-prop-traders.md)
 
 ## Why careful traders get caught
 
@@ -31,7 +33,7 @@ So each pattern below ends with **one rule, decided in advance**, while you are 
 
 Being caught by one of these says nothing about your intelligence. The person to blame is the one who lied.
 
-## The 8 patterns
+## The 9 patterns
 
 ### 1. "Send your MT5 password, we trade it for you"
 
@@ -106,6 +108,31 @@ Being caught by one of these says nothing about your intelligence. The person to
 - **Rule decided in advance:** contact a company only through the links on its own website, and check every handle letter by letter.
 - **If you already paid or shared details:** change your passwords, tell your bank, and report the profile to the platform.
 
+### 9. "Don't tell your bank"
+
+> *Made-up example:* "Keep this between us. If your bank calls, say it's a family transfer. They won't understand."
+
+- **What they want:** a payment your bank would question, with nobody around to warn you.
+- **Why it works:** a secret feels like an insider's edge, and it keeps away exactly the people who could stop you.
+- **Worth knowing:** banks ask about unusual payments because this script is common. Their question is your chance to stop.
+- **Rule decided in advance:** if anyone wants a payment kept secret, tell someone today: your bank, a friend, a family member.
+- **If you already paid:** call your bank straight away, tell them the truth about the payment, and keep every message.
+
+## Quick quiz: real or scam?
+
+Six made-up messages from our "Spot the scam" series. Every one is a scam; the point is to see the tell quickly.
+
+| Made-up message | The tell | Rule decided in advance | Pattern |
+|---|---|---|---|
+| "Busy week? Share your MT5 login and password and our team trades for you overnight." | It asks for your trading password. | Your trading password stays with you, whoever asks. | [1](#1-send-your-mt5-password-we-trade-it-for-you) |
+| "Challenge breached? Pay $149, send your login, and we finish the retry for you." | Money and your login, right after a loss. | After a loss, a day off before you pay anyone anything. | [2](#2-failed-your-challenge-99-and-we-pass-the-next-one-for-you) |
+| "Good news: your account is approved for payout. Send a $480 release fee in crypto first." | New money before you see yours. | Fees come out of the payout. Never pay a fee to release a payout. | [3](#3-pay-a-fee-to-release-your-balance) |
+| "Security check: unusual login on your account. Verify your card here within 30 minutes." | One letter different in the sender's name, plus a deadline. | Reach a firm only through the site you typed in yourself, never through a link someone sent you. | [8](#8-a-copied-profile-in-the-comments) |
+| "Our gold calls: 47 green weeks in a row. Last 2 seats. DM now." | A perfect streak and a rush. Real trading has losing weeks. | A perfect streak is the warning, not the proof. Ask for a record you can check. | [6](#6-a-screenshot-as-proof) |
+| "Keep this between us. If your bank calls, say it's a family transfer." | You are asked to mislead your own bank. | Asked to keep a payment secret? Tell someone today. | [9](#9-dont-tell-your-bank) |
+
+Clone websites work the same way as copied profiles: they copy a real firm's name, address and registration number, and change only the web address, phone, email or bank details. If a registration number is quoted, look it up on the regulator's own register and use the contact details listed there.
+
 ## If you have already paid
 
 1. **Stop paying.** No fee, tax or "final payment" releases the money; each one usually leads to the next.
@@ -165,7 +192,7 @@ If any box stays empty, wait 24 hours and ask someone you trust.
 
 Corrections, translations and new patterns are welcome by issue or pull request. Please keep examples made up: do not name real companies or people.
 
-## Licence
+## Reuse
 
 [CC BY 4.0](LICENSE). Share and adapt with attribution.
 
